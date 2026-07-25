@@ -9,7 +9,7 @@ I build cross-platform apps, web tools, and CLI utilities.
 
 | Project | Stack | Description |
 |---|---|---|
-| [Tunisie Transport](https://github.com/YoussefMKM/Tunisie-Transport) | React Native | Mobile app for public transit in Greater Tunis — bus stops, departure times & live map navigation via OpenStreetMap |
+| [Tunisie Transport](https://github.com/YoussefMKM/Tunisie-Transport) | React Native | Mobile app for public transit in Greater Tunis. bus stops, departure times & live map navigation via OpenStreetMap |
 | [Tunisie Transport Flutter](https://github.com/YoussefMKM/Tunisie-Transport-Flutter) | Flutter / Dart | Same app rebuilt in Flutter to compare both ecosystems hands-on |
 | [Weather Forecast CLI](https://github.com/YoussefMKM/weather-forecast) | Python | CLI tool that fetches live weather data from an API and displays region-specific forecasts |
 | [Country Info](https://github.com/YoussefMKM/country-pls) | Python / PyQt | Desktop app using Qt Designer to display general information about countries |
