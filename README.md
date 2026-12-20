@@ -1,7 +1,7 @@
 # Hey, I'm Youssef 👋
 
 B.Sc. Informatik student at **RPTU Kaiserslautern**, focused on **mobile and full-stack development**.  
-I build cross-platform apps, web tools, and CLI utilities.
+I build cross-platform apps, web tools, CLI utilities, and parallel systems in Java.
 
 ---
 
@@ -9,7 +9,8 @@ I build cross-platform apps, web tools, and CLI utilities.
 
 | Project | Stack | Description |
 |---|---|---|
-| [Tunisie Transport](https://github.com/YoussefMKM/Tunisie-Transport) | React Native | Mobile app for public transit in Greater Tunis. bus stops, departure times & live map navigation via OpenStreetMap |
+| [Parallel Chess Search](https://github.com/YoussefMKM/Java-Schach-Engine) | Java / Docker / JMH | Parallelized Perft and Alpha-Beta search (university team project, RPTU) with JMH benchmarks covering load balancing, data races, false sharing, and GC overhead |
+| [Tunisie Transport](https://github.com/YoussefMKM/Tunisie-Transport) | React Native | Mobile app for public transit in Greater Tunis: bus stops, departure times & live map navigation via OpenStreetMap |
 | [Tunisie Transport Flutter](https://github.com/YoussefMKM/Tunisie-Transport-Flutter) | Flutter / Dart | Same app rebuilt in Flutter to compare both ecosystems hands-on |
 | [Weather Forecast CLI](https://github.com/YoussefMKM/weather-forecast) | Python | CLI tool that fetches live weather data from an API and displays region-specific forecasts |
 | [Country Info](https://github.com/YoussefMKM/country-pls) | Python / PyQt | Desktop app using Qt Designer to display general information about countries |
@@ -25,6 +26,7 @@ I build cross-platform apps, web tools, and CLI utilities.
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 
 **Mobile & Web**  
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
@@ -36,6 +38,8 @@ I build cross-platform apps, web tools, and CLI utilities.
 **Tools & OS**  
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat&logo=apachemaven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat&logo=gradle&logoColor=white)
 
 ---
@@ -43,8 +47,8 @@ I build cross-platform apps, web tools, and CLI utilities.
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YoussefMKM&show_icons=true&theme=default&hide_border=true&count_private=true" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMKM&layout=compact&theme=default&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=YoussefMKM&show_icons=true&theme=transparent&hide_border=true&count_private=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefMKM&layout=compact&theme=transparent&hide_border=true" height="150"/>
 </p>
 
 ---
